@@ -1,0 +1,32 @@
+# 复制为 config.yaml 后填写。config.yaml 不会进入开源仓库。
+# 也可以第一次双击 setup.bat，按屏幕提示填写。
+
+llm:
+  api_key: ""
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-chat"
+
+child:
+  name: "小朋友"
+  grade: 6
+  semester: first   # first=上学期  second=下学期
+  province: beijing
+  textbooks:
+    chinese: 部编
+    math: 人教
+    english: 人教PEP
+  promote_month: 9
+
+parent:
+  pin: "1234"   # 请改成家长自己的密码，不要告诉孩子
+
+whitelist:
+  - smartedu.cn
+  - basic.smartedu.cn
+  - www.smartedu.cn
+
+speak:
+  chinese_voice: zh-CN-XiaoxiaoNeural
+  english_voice: en-US-AnaNeural
+
+daily_minutes: 90

@@ -1,0 +1,17 @@
+.env
+config.yaml
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+logs/
+data/*
+!data/.gitkeep
+library/*
+!library/.gitkeep
+!library/把资料放这里.txt
+models/
+*.onnx
+.idea/
+.vscode/
