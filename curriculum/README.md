@@ -1,17 +1,30 @@
 # 公共学习资料
 
-这里只放可公开的学习骨架：知识点、顺序、自编练习。
+这里只放可公开的学习骨架：知识点、顺序、自编练习。不放教材全文。
+
+开源包按**科目 + 教材版本**提供骨架。省份只用来提示默认教材，真正加载以孩子档案里的教材为准。
 
 路径规则：
 
 ```text
-curriculum/省份/grade年级/first或second/科目/outline.md
+curriculum/editions/科目/版本/grade年级/first或second/outline.md
+curriculum/editions/科目/版本/grade年级/first或second/practice.md
 ```
 
-第一期已放入：
+例如：
 
-- beijing/grade6/first/chinese
-- beijing/grade6/first/math
-- beijing/grade6/first/english
+```text
+curriculum/editions/chinese/tongbian/grade6/first/outline.md
+curriculum/editions/math/renjiao/grade6/first/outline.md
+curriculum/editions/english/pep/grade6/first/outline.md
+```
 
-扩展其他年级或省份时，按同样结构新增即可。
+地域、学制和版本目录见 `catalog.yaml`。
+
+运行时再查孩子自己的资料：`library/`、屏幕作业、家长白名单网站。
+
+当前已放入：
+
+- 统编语文 六年级上学期
+- 人教数学 六年级上学期
+- 人教 PEP 英语 六年级上学期

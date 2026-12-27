@@ -1,0 +1,99 @@
+# 公开课程框架。只描述地域、学制和教材版本，不放教材原文。
+# 具体用书以孩子手里的课本为准。同一省、同一市甚至同一区都可能不同。
+
+principle:
+  pack: 开源包按科目和教材版本提供公开骨架
+  runtime: 运行时再查 library 资料、屏幕作业和家长白名单网站
+  fallback: 没有对应骨架时，按当前年级讲解，并请孩子对照课本
+
+school_systems:
+  "63": 小学六年、初中三年。全国多数地区。
+  "54": 小学五年、初中四年。上海全市，山东部分市，黑龙江部分市等。
+
+unified_subjects:
+  chinese: 语文，义务教育全国统编
+  morality: 道德与法治，义务教育全国统编
+  history: 历史，初中全国统编
+
+# 语数英当前先做。数学、英语按版本扩展，不按省复制同一套骨架。
+subjects_now:
+  - chinese
+  - math
+  - english
+
+editions:
+  chinese:
+    tongbian: 部编 / 统编
+  math:
+    renjiao: 人教
+    beishida: 北师大
+    beijing: 北京
+    sujiao: 苏教
+    qingdao: 青岛
+    jijiao: 冀教
+    xinan: 西南大学
+    huashi: 华东师大
+    zhejiao: 浙教
+    huke: 沪科技 / 苏科
+    hujiao: 沪教
+    xiangjiao: 湘教
+  english:
+    pep: 人教 PEP / 人教
+    waiyan: 外研
+    beijing: 北京
+    yilin: 译林
+    hujiao: 沪教
+    beishida: 北师大
+    jijiao: 冀教
+    kejiao: 教科
+    shanlv: 陕旅
+    chuanjiao: 川教
+    lujiao: 鲁教
+    guangzhou: 教科版广州
+    chongqing: 重庆大学
+
+regions:
+  beijing: 北京
+  tianjin: 天津
+  hebei: 河北
+  shanxi: 山西
+  neimenggu: 内蒙古
+  liaoning: 辽宁
+  jilin: 吉林
+  heilongjiang: 黑龙江
+  shanghai: 上海
+  jiangsu: 江苏
+  zhejiang: 浙江
+  anhui: 安徽
+  fujian: 福建
+  jiangxi: 江西
+  shandong: 山东
+  henan: 河南
+  hubei: 湖北
+  hunan: 湖南
+  guangdong: 广东
+  guangxi: 广西
+  hainan: 海南
+  chongqing: 重庆
+  sichuan: 四川
+  guizhou: 贵州
+  yunnan: 云南
+  xizang: 西藏
+  shaanxi: 陕西
+  gansu: 甘肃
+  qinghai: 青海
+  ningxia: 宁夏
+  xinjiang: 新疆
+
+defaults:
+  province: beijing
+  school_system: "63"
+  textbooks:
+    chinese: 部编
+    math: 人教
+    english: 人教PEP
+
+lookup:
+  official_catalog: 教育部义务教育国家课程教学用书目录
+  smartedu: https://basic.smartedu.cn/tchMaterial
+  note: 打开网页必须在家长白名单内。默认已包含智慧教育平台。

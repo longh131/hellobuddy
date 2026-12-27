@@ -1,7 +1,7 @@
 """Core helpers that do not need an API key."""
 
-from app.config import grade_label, semester_label
-from app.curriculum import list_available, load_outlines
+from app.config import grade_label, province_label, semester_label
+from app.curriculum import list_available, load_outlines, normalize_edition
 from app.library import describe_library
 from app.tools import parse_reminder
 from app.tutor import build_system_prompt
@@ -18,7 +18,7 @@ def test_grade_and_semester_labels() -> None:
 
 def test_curriculum_pack_exists() -> None:
     packs = list_available()
-    assert "beijing/grade6/first/math" in packs
+    assert "editions/math/renjiao/grade6/first" in packs
     text = load_outlines(
         {
             "child": {
@@ -31,6 +31,9 @@ def test_curriculum_pack_exists() -> None:
     )
     assert "分数乘法" in text
     assert "北京" in text
+    assert normalize_edition("english", "人教PEP") == "pep"
+    assert normalize_edition("math", "北师大") == "beishida"
+    assert province_label("shanghai") == "上海"
 
 
 def test_whitelist_and_wake() -> None:
